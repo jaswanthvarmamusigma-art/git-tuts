@@ -1,2 +1,3 @@
 this is my first git practise file.
 learning git step by step
+this line is added in feature-1 branch
